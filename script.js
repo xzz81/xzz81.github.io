@@ -57,7 +57,7 @@ if ("IntersectionObserver" in window) {
     { rootMargin: "-28% 0px -62%", threshold: 0 },
   );
 
-  document.querySelectorAll("main section[id]:not(#top)").forEach((section) => {
+  document.querySelectorAll("main > section[id]:not(#top)").forEach((section) => {
     sectionObserver.observe(section);
   });
 }
@@ -71,7 +71,7 @@ document.querySelectorAll("[data-figure-open]").forEach((trigger) => {
   trigger.addEventListener("click", () => {
     const thumbnail = trigger.querySelector("img");
     figureTrigger = trigger;
-    figureTitle.textContent = trigger.closest("article").querySelector("h3").textContent;
+    figureTitle.textContent = trigger.closest("article").querySelector(".publication-title").textContent;
     figureImage.src = thumbnail.currentSrc || thumbnail.src;
     figureImage.alt = thumbnail.alt;
     figureDialog.showModal();
