@@ -64,7 +64,7 @@
             <a href="mailto:yangddd0801@gmail.com">yangddd0801@gmail.com</a>
           </p>
           <p class="profile-cv">
-            <a href="assets/cv/Resume_ChengyangDong.pdf?v=1c25fdb20cdc" download="Resume_ChengyangDong.pdf">Download CV (PDF)</a>
+            <a href="assets/cv/Resume_ChengyangDong.pdf?v=c4f85c6dfde1" download="Resume_ChengyangDong.pdf">Download CV (PDF)</a>
           </p>
         </div>
       </section>
@@ -72,8 +72,9 @@
       <section class="section-block" id="about" aria-labelledby="about-title">
         <h2 id="about-title">About</h2>
         <p>
-          At Boden AI, I studied how robot-use agents (RUAs) can learn new skills
-          from the data they collect while interacting with their environment.
+          At Boden AI, I developed tools for robot-use agents (RUAs) and analyzed
+          their execution traces to understand where manipulation fails and how
+          agents decide when to stop searching.
           As a Research Assistant at Shenzhen University of Advanced Technology,
           I study training and inference in unified multimodal models to understand
           how they integrate information across modalities.
@@ -183,7 +184,7 @@
               <div class="publication-copy">
                 <h4 class="publication-title">EVO-RUA: A Robot-Use Agent for Bimanual Manipulation</h4>
                 <p class="publication-status">Research project</p>
-                <p class="entry-role">EVO-RUA uses RGB-D images from three cameras to locate objects, coordinate both arms, and verify task completion. The agent was evaluated on 40 simulated RoboDojo tasks, including pouring liquids and inserting a plug into a socket.</p>
+                <p class="entry-role">EVO-RUA uses three RGB-D cameras to guide both arms and verify task completion. It earned full credit on 30 of 40 simulated RoboDojo tasks, including pouring liquids and inserting a plug into a socket.</p>
               </div>
             </article>
           </div>
@@ -340,7 +341,7 @@
             <div>
               <h3>Boden AI</h3>
               <p class="entry-role">Remote</p>
-              <p>I studied recursive self-improvement in <strong>robot-use agents (RUAs)</strong>. For bimanual tasks, I collected <strong>multimodal interaction data</strong> including multi-view RGB-D images, tool calls, and action feedback. I compared successful and failed trajectories to pinpoint where execution broke down, then explored how to turn recurring steps into reusable code and improve contact-rich skills through reinforcement learning.</p>
+              <p>I developed a common interface in <a href="https://github.com/Elvin-yk/EvoAB" target="_blank" rel="noopener noreferrer">EvoAB</a> that lets <strong>robot-use agents (RUAs)</strong> control robot arms, execute code, and invoke learned policies. I collected and analyzed <strong>interaction traces</strong> from 40 simulated bimanual tasks in RoboDojo. Matching <a href="#evo-rua">EVO-RUA</a>’s 4,417 tool calls to camera views and measured arm poses helped distinguish a rejected motion plan from a movement that fell short. On <a href="#roborookie">RoboRookie</a>, I examined when agents stopped searching for hidden objects. In successful RGB trials with at least one target, the average time from the last retrieval to the stop signal ranged from 32 to 37 seconds across models.</p>
             </div>
           </article>
 
