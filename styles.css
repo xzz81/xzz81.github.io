@@ -567,6 +567,26 @@ body.figure-open {
   font-size: 14px;
 }
 
+.experience-details {
+  margin-top: 6px;
+  padding-left: 1.2em;
+  list-style: disc;
+  font-size: 15px;
+}
+
+.experience-details li + li {
+  margin-top: 6px;
+}
+
+.experience-details strong {
+  margin-right: 0.5em;
+}
+
+.publication-result {
+  margin-top: 6px;
+  font-size: 15px;
+}
+
 .teaching-events {
   display: grid;
   grid-template-columns: 1fr 1fr;
